@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Zoo Park — ajoyib hayvonot bog‘i">
+  <title>Zoo Park | Hayvonot olamiga sayohat</title>
+
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./responsive.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">🦁 Zoo<span>Park</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Menyuni ochish">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Bosh sahifa</a></li>
+        <li><a href="#animals">Hayvonlar</a></li>
+        <li><a href="#tickets">Chiptalar</a></li>
+        <li><a href="#about">Biz haqimizda</a></li>
+        <li><a href="#gallery">Galereya</a></li>
+        <li><a href="#contact">Aloqa</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Mavzuni almashtirish">🌙</button>
+        <button id="profileBtn" class="profile-btn">Profil</button>
+        <button id="cartBtn" class="cart-btn">🛒 <span id="cartCount">0</span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <span class="hero-label">🌿 Tabiat mo‘jizalari olamiga xush kelibsiz</span>
+        <h1>Hayvonot olamini <span>biz bilan</span> kashf eting!</h1>
+        <p>Yuzlab ajoyib hayvonlar, unutilmas taassurotlar va oilaviy dam olish uchun eng yaxshi maskan.</p>
+        <div class="hero-buttons">
+          <a href="#animals" class="btn btn-primary">Hayvonlarni ko‘rish</a>
+          <a href="#tickets" class="btn btn-outline">Chipta olish</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats container">
+      <div class="stat-card"><strong>45+</strong><span>Hayvon turi</span></div>
+      <div class="stat-card"><strong>10K+</strong><span>Mehmonlar</span></div>
+      <div class="stat-card"><strong>20+</strong><span>Mutaxassislar</span></div>
+      <div class="stat-card"><strong>7/7</strong><span>Har kuni ochiq</span></div>
+    </section>
+
+    <section class="section container" id="animals">
+      <div class="section-heading">
+        <span class="eyebrow">Bizning mehmonlarimiz</span>
+        <h2>Hayvonot olami</h2>
+        <p>Sevimli hayvonlaringizni toping va ular haqida qiziqarli ma’lumotlarni o‘qing.</p>
+      </div>
+
+      <div class="animal-tools">
+        <input id="animalSearch" type="search" placeholder="Hayvon nomini qidiring...">
+        <select id="animalCategory">
+          <option value="all">Barcha hayvonlar</option>
+          <option value="yirtqich">Yirtqichlar</option>
+          <option value="sutemizuvchi">Sutemizuvchilar</option>
+          <option value="qush">Qushlar</option>
+          <option value="suv">Suv hayvonlari</option>
+          <option value="sudraluvchi">Sudralib yuruvchilar</option>
+        </select>
+      </div>
+
+      <div class="animal-grid" id="animalGrid"></div>
+      <p class="empty-message" id="emptyMessage" hidden>Hayvon topilmadi.</p>
+    </section>
+
+    <section class="ticket-section" id="tickets">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Tashrifingizni rejalashtiring</span>
+          <h2>Chipta narxlari</h2>
+          <p>O‘zingizga mos chiptani tanlang.</p>
+        </div>
+
+        <div class="ticket-grid">
+          <article class="ticket-card">
+            <div class="ticket-icon">🎓</div>
+            <h3>Universitet talabalari</h3>
+            <div class="ticket-price">Bepul</div>
+            <p>Talabalik guvohnomasi bilan.</p>
+            <button class="btn btn-primary ticket-buy" data-type="Talaba" data-price="0">Chipta olish</button>
+          </article>
+
+          <article class="ticket-card">
+            <div class="ticket-icon">🧒</div>
+            <h3>6 yoshgacha</h3>
+            <div class="ticket-price">Bepul</div>
+            <p>Kichkintoylar uchun bepul kirish.</p>
+            <button class="btn btn-primary ticket-buy" data-type="6 yoshgacha" data-price="0">Chipta olish</button>
+          </article>
+
+          <article class="ticket-card featured">
+            <div class="ticket-icon">🧑</div>
+            <h3>7–15 yosh</h3>
+            <div class="ticket-price">40 000 <small>so‘m</small></div>
+            <p>Bolalar uchun kirish chiptasi.</p>
+            <button class="btn btn-primary ticket-buy" data-type="7–15 yosh" data-price="40000">Chipta olish</button>
+          </article>
+
+          <article class="ticket-card">
+            <div class="ticket-icon">👨</div>
+            <h3>16–60 yosh</h3>
+            <div class="ticket-price">70 000 <small>so‘m</small></div>
+            <p>Kattalar uchun kirish chiptasi.</p>
+            <button class="btn btn-primary ticket-buy" data-type="16–60 yosh" data-price="70000">Chipta olish</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section container" id="about">
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=900" alt="Arslon">
+      </div>
+      <div class="about-content">
+        <span class="eyebrow">Biz haqimizda</span>
+        <h2>Tabiatni sevamiz, hayvonlarni asraymiz</h2>
+        <p>Zoo Park — oilaviy dam olish, hayvonot olamini o‘rganish va tabiatni qadrlash uchun yaratilgan maskan.</p>
+        <p>Biz hayvonlarga mehr bilan munosabatda bo‘lish, ularning yashash muhitini asrash va tashrif buyuruvchilarga bilim berishni maqsad qilganmiz.</p>
+        <a href="#contact" class="btn btn-primary">Biz bilan bog‘lanish</a>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Unutilmas lahzalar</span>
+          <h2>Bizning galereyamiz</h2>
+        </div>
+        <div class="gallery-grid">
+          <img src="https://images.unsplash.com/photo-1561731216-c3a4d99437d5?w=700" alt="Yo‘lbars">
+          <img src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?w=700" alt="Jirafa">
+          <img src="https://images.unsplash.com/photo-1549366021-9f761d450615?w=700" alt="Zebra">
+          <img src="https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?w=700" alt="Panda">
+        </div>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <div class="section-heading">
+        <span class="eyebrow">Biz bilan bog‘laning</span>
+        <h2>Aloqa ma’lumotlari</h2>
+      </div>
+      <div class="contact-card">
+        <p>📞 Telefon: +998 91 610 00 00</p>
+        <p>📞 Qo‘shimcha: +998 90 123 45 67</p>
+        <p>📧 Email: info@zoopark.uz</p>
+        <p>📍 Manzil: Toshkent, O‘zbekiston</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="logo">🦁 Zoo<span>Park</span></a>
+      <p>© 2026 Zoo Park. Barcha huquqlar himoyalangan.</p>
+      <a href="#home">Yuqoriga ↑</a>
+    </div>
+  </footer>
+
+  <div class="modal" id="cartModal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" data-close="cartModal">×</button>
+      <h2>Savatcha</h2>
+      <div id="cartItems"></div>
+      <div class="cart-total" id="cartTotal">Jami: 0 so‘m</div>
+      <button class="btn btn-primary" id="checkoutBtn">Buyurtmani rasmiylashtirish</button>
+    </div>
+  </div>
+
+  <div class="modal" id="profileModal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" data-close="profileModal">×</button>
+      <h2 id="authTitle">Profilga kirish</h2>
+      <form id="authForm">
+        <input id="authName" type="text" placeholder="Ismingiz" required>
+        <input id="authPhone" type="tel" placeholder="Telefon raqamingiz" required>
+        <button class="btn btn-primary" type="submit">Davom etish</button>
+      </form>
+      <p id="authMessage"></p>
+    </div>
+  </div>
+
+  <div class="modal" id="successModal" aria-hidden="true">
+    <div class="modal-content success-content">
+      <button class="modal-close" data-close="successModal">×</button>
+      <div class="success-icon">✓</div>
+      <h2>Buyurtma qabul qilindi!</h2>
+      <p id="successMessage">Rahmat! Buyurtmangiz qabul qilindi.</p>
+      <button class="btn btn-primary" data-close="successModal">Yopish</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
